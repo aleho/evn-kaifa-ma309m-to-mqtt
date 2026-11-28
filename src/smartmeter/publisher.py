@@ -13,6 +13,7 @@ class Publisher:
         self.client.username_pw_set(user, password)
         self.client.reconnect_delay_set(min_delay=5, max_delay=120)
         self.client.connect(host, port=int(port))
+        self.client.loop_start()
 
     def publish_data(self, data):
         self.client.publish("smartmeter/total/P", data["total/P"])
