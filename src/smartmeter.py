@@ -17,7 +17,7 @@ def print_data(data):
     print("Spannung L1: "         + str(data["voltage/L1"]) + " V")
     print("Spannung L2: "         + str(data["voltage/L2"]) + " V")
     print("Spannung L3: "         + str(data["voltage/L3"]) + " V")
-    print("Strom L1: "            + str(data["current/L1"]) + " V")
+    print("Strom L1: "            + str(data["current/L1"]) + " A")
     print("Strom L2: "            + str(data["current/L2"]) + " A")
     print("Strom L3: "            + str(data["current/L3"]) + " A")
     print("Leistungsfaktor: "     + str(data["factor/efficiency"]))
